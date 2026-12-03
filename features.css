@@ -132,7 +132,7 @@
 .story h3, .story-copy h3 { margin: 0 0 .3rem; font: 600 1.6rem/1.12 var(--display); text-wrap: balance; }
 .story p, .story-copy p { overflow-wrap: break-word; }
 .story-copy h3 { font-size: clamp(1.9rem, 5vw, 2.7rem); }
-.story-copy blockquote { margin: 1.2rem 0; padding: 0 0 0 1.1rem; border-left: 2px solid var(--gold); font: italic 500 1.35rem/1.35 var(--display); }
+.story blockquote, .story-copy blockquote { margin: 1.2rem 0; padding: 0 0 0 1.1rem; border-left: 2px solid var(--gold); font: italic 500 1.35rem/1.35 var(--display); }
 .story-open { min-height: 44px; padding: 0; border: 0; background: none; color: #235d46; font: 600 .88rem var(--sans); text-decoration: underline; text-underline-offset: .3em; text-decoration-thickness: 1px; cursor: pointer; }
 .story-open:hover { text-decoration-thickness: 2px; }
 .story-features { display: grid; gap: clamp(3rem, 7vw, 5.5rem); }
