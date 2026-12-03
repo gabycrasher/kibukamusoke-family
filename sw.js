@@ -1,7 +1,7 @@
 ﻿/* Kibukamusoke Family Archive: offline support. The archive is cached exactly as published
    (still encrypted), so it opens without internet but still needs the password.
    Bump VERSION whenever the site is rebuilt and republished. */
-const VERSION = 'kf-v6';
+const VERSION = 'kf-v7';
 const CORE = [
   './',
   './index.html',
@@ -25,6 +25,7 @@ self.addEventListener('fetch', (e) => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.pathname.includes('/media/')) return; // large files: fetched on request, never stored for offline use
   // Pages: try the network first so updates arrive, fall back to the cached copy offline.
   if (req.mode === 'navigate') {
     e.respondWith(fetch(req).then((res) => { const copy = res.clone(); caches.open(VERSION).then((c) => c.put('./index.html', copy)); return res; }).catch(() => caches.match('./index.html')));
