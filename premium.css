@@ -1341,3 +1341,13 @@ body.command-open {
     transition-duration: .01ms !important;
   }
 }
+
+/* Small credit line under the main title ("by SKM Eagle Group"). */
+.hero-by {
+  margin: clamp(.7rem, 2.2vw, 1.9rem) 0 1.1rem;
+  font: 600 .78rem var(--caps);
+  letter-spacing: .28em;
+  text-transform: uppercase;
+  color: var(--museum-gold);
+  opacity: .9;
+}
