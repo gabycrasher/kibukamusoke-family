@@ -164,3 +164,20 @@
 }
 @media (prefers-reduced-motion: reduce) { .story-play.is-busy svg { animation: none; } }
 @media (max-width: 520px) { .story-play { padding: .8rem; } .story-play svg { width: 56px; height: 56px; padding: 15px 13px 15px 17px; } }
+
+/* Calendar: next 3 months by default, month picker, name look-up, "See more" */
+.cal-find { display: grid; gap: .8rem; margin-bottom: 1.1rem; }
+@media (min-width: 640px) { .cal-find { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); max-width: 760px; } }
+.cal-field { display: grid; gap: .35rem; }
+.cal-field span { font: 600 .62rem var(--caps); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); }
+.cal-field input, .cal-field select { height: 50px; padding: 0 1rem; border: 1px solid var(--museum-border, var(--line-soft)); border-radius: 14px; background: #fff; font: inherit; font-size: 1rem; color: var(--ink); outline: none; min-width: 0; width: 100%; }
+.cal-field input:focus, .cal-field select:focus { border-color: var(--gold); box-shadow: 0 0 0 4px rgba(200, 164, 93, .18); }
+.cal-status { min-height: 1.2em; margin: -.6rem 0 1rem; font-size: .92rem; color: var(--muted); }
+.cal-status:empty { display: none; }
+.cal-nodate { display: block; margin-top: .35rem; }
+.cal-status button { padding: 0; border: 0; background: none; font: inherit; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.cal-status .cal-clear { margin-left: .4rem; color: var(--gold-3, #8a6d2f); }
+.cal-month h3 em { font-style: normal; font-size: .9rem; color: var(--muted); margin-left: .3rem; margin-right: auto; }
+.cal-more { display: flex; justify-content: center; margin-top: 1.4rem; }
+.cal-more .btn-line { color: var(--ink); }
+.cal-more [hidden] { display: none; }
