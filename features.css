@@ -181,3 +181,6 @@
 .cal-more { display: flex; justify-content: center; margin-top: 1.4rem; }
 .cal-more .btn-line { color: var(--ink); }
 .cal-more [hidden] { display: none; }
+
+/* Photo on a story card (Abaana grid) */
+.story.has-photo .story-photo { width: 132px; margin: 0 0 1rem; border-radius: 14px; box-shadow: 0 10px 24px rgba(24, 33, 29, .14); }
