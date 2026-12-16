@@ -204,3 +204,7 @@
 .book-end { font-style: italic; color: var(--muted); }
 .book-note { padding: .9rem 1rem; border-left: 3px solid var(--gold); background: var(--ivory, #faf6ec); font-size: .94rem; }
 .book-credit { font: italic 500 1.05rem/1.5 var(--display); color: #4a4234; }
+/* Person photos in avatars (kf-v19) */
+.avatar.has-photo { overflow: hidden; padding: 0; }
+.avatar.has-photo img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.avatar-lg.has-photo { width: 112px; height: 112px; cursor: zoom-in; }
