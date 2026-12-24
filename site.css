@@ -387,6 +387,9 @@ li[aria-expanded="true"] > .node .toggle { transform: rotate(45deg); background:
 .footer p { max-width: 60ch; margin-inline: auto; }
 .footer p[data-footer-verse] { font: italic 500 1.25rem/1.4 var(--display); color: var(--gold-2); }
 .footer-small { font-size: .84rem; }
+.footer .footer-credit { margin: 1.4rem auto .4rem; padding-top: 1.2rem; max-width: 34ch; border-top: 1px solid rgba(247, 242, 231, .16); font-size: .92rem; line-height: 1.6; }
+.footer-credit span { display: block; font: 600 .8rem/1.6 var(--caps); letter-spacing: .1em; color: var(--gold-2); }
+.footer-credit b { white-space: nowrap; font-weight: 600; color: var(--ivory); }
 .footer .btn-line { margin-top: 1rem; color: var(--gold-2); }
 
 /* ================= Lightbox ================= */
