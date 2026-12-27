@@ -156,6 +156,7 @@
 .story { padding: 1.8rem 0 1.4rem; border-top: 1px solid rgba(24, 33, 29, .16); break-inside: avoid; }
 .drawer-story .story-photo { width: 150px; margin-bottom: .4rem; }
 .drawer-story .story-video { margin: 1.2rem 0; }
+.drawer-story blockquote { margin: 1rem 0; padding: 0 0 0 1rem; border-left: 2px solid var(--gold); font: italic 500 1.2rem/1.35 var(--display); }
 @media (min-width: 760px) { .story-grid { columns: 2; column-gap: clamp(2rem, 5vw, 4.5rem); } }
 @media (min-width: 900px) {
   .story-feature { grid-template-columns: 1.1fr 1fr; column-gap: clamp(2rem, 5vw, 4.5rem); }
